@@ -1,0 +1,46 @@
+
+2026-02-19 14:34:07 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-02-19 14:34:07 | DEBUG    | trading_bot.client | API request  → GET /fapi/v1/ping params={}
+2026-02-19 14:34:07 | DEBUG    | trading_bot.client | API response ← 200 {}
+2026-02-19 14:34:07 | INFO     | trading_bot.client | Ping successful.
+2026-02-19 14:34:07 | DEBUG    | trading_bot.client | API request  → GET /fapi/v1/time params={}
+2026-02-19 14:34:07 | DEBUG    | trading_bot.client | API response ← 200 {'serverTime': 1771491847847}
+2026-02-19 14:34:07 | DEBUG    | trading_bot.validators | Order type validated: MARKET
+2026-02-19 14:34:07 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-02-19 14:34:07 | DEBUG    | trading_bot.validators | Side validated: BUY
+2026-02-19 14:34:07 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-02-19 14:34:07 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': Decimal('0.001'), 'price': None, 'stop_price': None}
+2026-02-19 14:34:07 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-02-19 14:34:07 | INFO     | trading_bot.orders | Order request summary: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-02-19 14:34:07 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-02-19 14:34:07 | DEBUG    | trading_bot.client | API request  → POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'recvWindow': 5000, 'timestamp': 1771491847995, 'signature': '6a82cae719becde282e491cdcf283b50f8344f2c2c172e3a90e0fdd521ac8a0d'}
+2026-02-19 14:34:08 | DEBUG    | trading_bot.client | API response ← 401 {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-02-19 14:34:08 | ERROR    | trading_bot.client | API error: HTTP 401 – code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-02-19 14:34:08 | ERROR    | trading_bot | Binance API error: HTTP 401 – Binance error -2015: Invalid API-key, IP, or permissions for action
+2026-02-19 14:34:21 | DEBUG    | trading_bot.validators | Order type validated: LIMIT
+2026-02-19 14:34:21 | DEBUG    | trading_bot.validators | Symbol validated: ETHUSDT
+2026-02-19 14:34:21 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-02-19 14:34:21 | DEBUG    | trading_bot.validators | Quantity validated: 0.05
+2026-02-19 14:34:21 | DEBUG    | trading_bot.validators | Price validated: 3000
+2026-02-19 14:34:21 | INFO     | trading_bot | Order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': Decimal('0.05'), 'price': Decimal('3000'), 'stop_price': None}
+2026-02-19 14:34:21 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-02-19 14:34:21 | INFO     | trading_bot.orders | Order request summary: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3000', 'timeInForce': 'GTC'}
+2026-02-19 14:34:21 | INFO     | trading_bot.client | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3000', 'timeInForce': 'GTC'}
+2026-02-19 14:34:21 | DEBUG    | trading_bot.client | API request  → POST /fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.05', 'price': '3000', 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1771491861610, 'signature': '00755c406ac27a25fb4d42028d714a58e3aa2f2951cba84885d8a980e175b91a'}
+2026-02-19 14:34:21 | DEBUG    | trading_bot.client | API response ← 401 {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-02-19 14:34:21 | ERROR    | trading_bot.client | API error: HTTP 401 – code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-02-19 14:34:21 | ERROR    | trading_bot | Binance API error: HTTP 401 – Binance error -2015: Invalid API-key, IP, or permissions for action
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Order type validated: STOP_LIMIT
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Symbol validated: BTCUSDT
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Side validated: SELL
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Quantity validated: 0.001
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Price validated: 94000
+2026-02-19 14:34:22 | DEBUG    | trading_bot.validators | Stop price validated: 94500
+2026-02-19 14:34:22 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP_LIMIT', 'quantity': Decimal('0.001'), 'price': Decimal('94000'), 'stop_price': Decimal('94500')}
+2026-02-19 14:34:22 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-02-19 14:34:22 | INFO     | trading_bot.orders | Order request summary: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '94000', 'timeInForce': 'GTC', 'stopPrice': '94500'}
+2026-02-19 14:34:22 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '94000', 'timeInForce': 'GTC', 'stopPrice': '94500'}
+2026-02-19 14:34:22 | DEBUG    | trading_bot.client | API request  → POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '94000', 'timeInForce': 'GTC', 'stopPrice': '94500', 'recvWindow': 5000, 'timestamp': 1771491862070, 'signature': 'a10f98c9160d3f8fc01092e93013b0d0989f57077b2d6af84d1299d6c1f7e60c'}
+2026-02-19 14:34:22 | DEBUG    | trading_bot.client | API response ← 401 {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-02-19 14:34:22 | ERROR    | trading_bot.client | API error: HTTP 401 – code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-02-19 14:34:22 | ERROR    | trading_bot | Binance API error: HTTP 401 – Binance error -2015: Invalid API-key, IP, or permissions for action

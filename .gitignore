@@ -1,0 +1,26 @@
+# Byte-compiled / optimised
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables (contains secrets)
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
